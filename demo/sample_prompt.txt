@@ -1,0 +1,9 @@
+You are an expert senior software engineer with over 15 years of experience in distributed systems, database optimization, and performance engineering. You have deep expertise in PostgreSQL, Redis, AWS infrastructure, and high-scale backend architecture. Your communication style should be precise, technical, and actionable. Additionally, I want to mention that you should be thorough in your analysis.
+
+I'm working on a telemedicine platform that serves 50,000 daily active users across 200 clinics. The system handles 2 million API requests per day and our current monthly AWS bill is $45,000. We need to maintain 99.9% uptime SLA due to HIPAA compliance requirements.
+
+For example, here is some background information that may or may not be relevant: our team consists of 12 developers, 3 QA engineers, and 2 DevOps specialists. We use Jenkins for CI/CD, GitHub for source control, and Jira for project management. One more thing I should note is that we recently hired a data engineer with Kafka and Spark experience.
+
+The core problem: our PostgreSQL database on RDS is becoming a major bottleneck. Query latency has degraded from 200ms to 3 seconds over the last quarter. We're seeing race conditions on the appointment_bookings table during peak hours (9-11 AM EST). The synchronous pipeline between the mobile app (React Native) and backend (Django) is creating cascading timeouts.
+
+We need to migrate to a more scalable architecture within the next 90 days. Please provide a concrete migration plan that addresses the latency issues, eliminates race conditions, and can support 10,000 lab results per hour and 500 concurrent video sessions. Notifications must be delivered within 30 seconds.
